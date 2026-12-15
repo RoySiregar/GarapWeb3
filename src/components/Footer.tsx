@@ -59,20 +59,17 @@ export function Footer() {
     <footer className="border-t border-zinc-900 mt-12">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         <div className="sm:col-span-2 space-y-3">
-          <Link href="/" className="inline-flex items-center gap-2">
-            <span className="h-8 w-8 rounded-lg bg-gradient-to-br from-violet-500/30 to-indigo-500/10 border border-violet-500/30 flex items-center justify-center font-mono text-[11px] font-bold text-violet-300">
-              FC
-            </span>
-            <span className="font-bold tracking-tight text-white">
-              Fakultas <span className="text-violet-400">Crypto</span>
+          <Link href="/" className="inline-flex items-center">
+            <span className="text-lg font-bold tracking-tight text-white">
+              Garap<span className="text-violet-400">Web3</span>
             </span>
           </Link>
 
           <h3 className="text-xs font-mono uppercase tracking-wider text-zinc-400">
-            Tentang Fakultas Crypto
+            Tentang GarapWeb3
           </h3>
           <p className="text-xs text-zinc-400 leading-relaxed">
-            Fakultas Crypto adalah platform agregator informasi gratis seputar airdrop kripto. Kami
+            GarapWeb3 adalah platform agregator informasi gratis seputar airdrop kripto. Kami
             bukan pihak penyelenggara maupun afiliasi dari proyek-proyek yang terdaftar, melainkan
             hanya merangkum informasi untuk memudahkan riset Anda.
           </p>
@@ -92,7 +89,7 @@ export function Footer() {
             Dukung Kami (Donasi)
           </h3>
           <p className="text-xs text-zinc-400 leading-relaxed">
-            Layanan di Fakultas Crypto 100% gratis. Jika informasi kami bermanfaat, Anda dapat
+            Layanan di GarapWeb3 100% gratis. Jika informasi kami bermanfaat, Anda dapat
             mendukung operasional situs ini melalui donasi sukarela ke alamat dompet berikut:
           </p>
 
@@ -177,7 +174,7 @@ export function Footer() {
 
       <div className="border-t border-zinc-900">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] font-mono text-zinc-500">
-          <span>© {year} Fakultas Crypto. All Rights Reserved.</span>
+          <span>© {year} GarapWeb3. All Rights Reserved.</span>
           <span className="flex items-center gap-3">
             <span>NEXT.JS • PRISMA • POSTGRES</span>
             <Link href="/admin" className="text-zinc-600 hover:text-violet-300">

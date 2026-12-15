@@ -5,7 +5,7 @@ import { SITE_LINKS } from '@/lib/site-links';
 
 export const metadata: Metadata = {
   title: 'Contact / Get Listed',
-  description: 'Hubungi Fakultas Crypto untuk pertanyaan, kerja sama, atau pengajuan listing proyek.',
+  description: 'Hubungi GarapWeb3 untuk pertanyaan, kerja sama, atau pengajuan listing proyek.',
   alternates: { canonical: '/contact' },
 };
 

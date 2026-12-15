@@ -63,7 +63,7 @@ export default async function ProjectPage({
         name: project.name,
         description: project.shortDesc,
         url: absoluteUrl(`/garapan/${project.slug}`),
-        isPartOf: { '@type': 'WebSite', name: 'Fakultas Crypto', url: siteBase() },
+        isPartOf: { '@type': 'WebSite', name: 'GarapWeb3', url: siteBase() },
       },
       {
         '@type': 'BreadcrumbList',

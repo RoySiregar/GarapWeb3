@@ -2,7 +2,7 @@ import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 
-const COOKIE = 'fakultas_admin';
+const COOKIE = 'garapweb3_admin';
 const MAX_AGE = 60 * 60 * 24 * 7; // 7 days
 
 function secret(): string {

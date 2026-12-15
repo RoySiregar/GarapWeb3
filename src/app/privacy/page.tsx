@@ -4,7 +4,7 @@ import { LegalPage } from '@/components/LegalPage';
 
 export const metadata: Metadata = {
   title: 'Kebijakan Privasi',
-  description: 'Kebijakan privasi Fakultas Crypto: data, cookie, dan penyimpanan lokal.',
+  description: 'Kebijakan privasi GarapWeb3: data, cookie, dan penyimpanan lokal.',
   alternates: { canonical: '/privacy' },
 };
 

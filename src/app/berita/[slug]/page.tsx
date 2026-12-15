@@ -56,8 +56,8 @@ export default async function NewsDetailPage({
     datePublished: new Date(article.publishedAt).toISOString(),
     dateModified: new Date(article.updatedAt).toISOString(),
     mainEntityOfPage: absoluteUrl(`/berita/${article.slug}`),
-    author: { '@type': 'Organization', name: 'Fakultas Crypto' },
-    publisher: { '@type': 'Organization', name: 'Fakultas Crypto' },
+    author: { '@type': 'Organization', name: 'GarapWeb3' },
+    publisher: { '@type': 'Organization', name: 'GarapWeb3' },
     ...(article.coverUrl ? { image: [article.coverUrl] } : {}),
   };
 

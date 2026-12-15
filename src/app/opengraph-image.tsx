@@ -2,7 +2,7 @@ import { ogContentType, ogSize, renderOg } from '@/lib/og';
 
 export const size = ogSize;
 export const contentType = ogContentType;
-export const alt = 'Fakultas Crypto — Direktori Airdrop & Garapan';
+export const alt = 'GarapWeb3 — Direktori Airdrop & Garapan';
 
 export default function Image() {
   return renderOg({

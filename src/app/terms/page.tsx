@@ -4,7 +4,7 @@ import { LegalPage } from '@/components/LegalPage';
 
 export const metadata: Metadata = {
   title: 'Syarat & Ketentuan',
-  description: 'Ketentuan penggunaan situs Fakultas Crypto.',
+  description: 'Ketentuan penggunaan situs GarapWeb3.',
   alternates: { canonical: '/terms' },
 };
 
@@ -15,11 +15,11 @@ export default function TermsPage() {
       updated="Desember 2026"
       note="Dokumen ini adalah kerangka umum dan bukan nasihat hukum. Konsultasikan dengan penasihat hukum sebelum mengandalkannya."
     >
-      <p>Dengan mengakses Fakultas Crypto, Anda menyetujui ketentuan penggunaan berikut.</p>
+      <p>Dengan mengakses GarapWeb3, Anda menyetujui ketentuan penggunaan berikut.</p>
 
       <h2>1. Layanan informasi</h2>
       <p>
-        Fakultas Crypto adalah platform agregator informasi gratis seputar airdrop, testnet, dan
+        GarapWeb3 adalah platform agregator informasi gratis seputar airdrop, testnet, dan
         Web3 games. Kami bukan penyelenggara, afiliasi, atau perwakilan resmi dari proyek yang
         terdaftar.
       </p>

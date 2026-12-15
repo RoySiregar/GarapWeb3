@@ -9,7 +9,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const { slug } = await params;
 
   let title = 'Berita Crypto';
-  let subtitle = 'Update airdrop, testnet, dan tren Web3 — Fakultas Crypto';
+  let subtitle = 'Update airdrop, testnet, dan tren Web3 — GarapWeb3';
   const badge = 'BERITA';
 
   try {

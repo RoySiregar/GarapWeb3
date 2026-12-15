@@ -21,34 +21,17 @@ export function renderOg({ title, subtitle, badge }: OgInput) {
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-          <div style={{ display: 'flex', alignItems: 'center' }}>
-            <div
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                width: 60,
-                height: 60,
-                borderRadius: 16,
-                background: '#8b5cf6',
-                fontSize: 32,
-                fontWeight: 800,
-              }}
-            >
-              F
-            </div>
-            <div
-              style={{
-                display: 'flex',
-                marginLeft: 20,
-                fontSize: 26,
-                fontWeight: 700,
-                letterSpacing: 5,
-                color: '#d4d4d8',
-              }}
-            >
-              FAKULTAS CRYPTO
-            </div>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              fontSize: 30,
+              fontWeight: 800,
+              letterSpacing: 6,
+              color: '#d4d4d8',
+            }}
+          >
+            GARAPWEB3
           </div>
           {badge ? (
             <div

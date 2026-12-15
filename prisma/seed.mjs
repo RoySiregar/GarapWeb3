@@ -144,7 +144,7 @@ const news = [
     title: 'Cara Aman Ikut Airdrop: Checklist Anti-Scam',
     excerpt: 'Sebelum connect wallet, pastikan link resmi, hindari seed phrase, dan pisahkan wallet garapan.',
     content:
-      'Airdrop adalah magnet scam. Beberapa aturan wajib:\n\n1) Selalu verifikasi link resmi lewat website/X/Discord official.\n2) JANGAN pernah membagikan seed phrase.\n3) Gunakan wallet terpisah khusus garapan.\n4) Hati-hati "claim" palsu dan signature berbahaya.\n5) DYOR — tidak ada jaminan reward.\n\nFakultas Crypto hanya mengumpulkan informasi; keputusan tetap milik Anda.',
+      'Airdrop adalah magnet scam. Beberapa aturan wajib:\n\n1) Selalu verifikasi link resmi lewat website/X/Discord official.\n2) JANGAN pernah membagikan seed phrase.\n3) Gunakan wallet terpisah khusus garapan.\n4) Hati-hati "claim" palsu dan signature berbahaya.\n5) DYOR — tidak ada jaminan reward.\n\nGarapWeb3 hanya mengumpulkan informasi; keputusan tetap milik Anda.',
     publishedAt: new Date('2026-11-28T09:00:00Z'),
     published: true,
   },

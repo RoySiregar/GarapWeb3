@@ -7,26 +7,26 @@ import { siteBase } from '@/lib/seo';
 export const metadata: Metadata = {
   metadataBase: new URL(siteBase()),
   title: {
-    default: 'Fakultas Crypto — Direktori Airdrop & Garapan',
-    template: '%s · Fakultas Crypto',
+    default: 'GarapWeb3 — Direktori Airdrop & Garapan',
+    template: '%s · GarapWeb3',
   },
   description:
     'Kurasi airdrop, testnet, dan Web3 games lengkap dengan panduan langkah demi langkah, estimasi reward, status biaya, dan jaringan. DYOR.',
-  applicationName: 'Fakultas Crypto',
+  applicationName: 'GarapWeb3',
   keywords: ['airdrop', 'crypto', 'testnet', 'web3 games', 'garapan', 'retroactive', 'DYOR'],
-  authors: [{ name: 'Fakultas Crypto' }],
+  authors: [{ name: 'GarapWeb3' }],
   openGraph: {
-    title: 'Fakultas Crypto — Direktori Airdrop & Garapan',
+    title: 'GarapWeb3 — Direktori Airdrop & Garapan',
     description:
       'Kurasi airdrop, testnet, dan Web3 games lengkap dengan panduan langkah demi langkah.',
     type: 'website',
-    siteName: 'Fakultas Crypto',
+    siteName: 'GarapWeb3',
     url: siteBase(),
     locale: 'id_ID',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Fakultas Crypto — Direktori Airdrop & Garapan',
+    title: 'GarapWeb3 — Direktori Airdrop & Garapan',
     description: 'Kurasi airdrop & garapan dengan panduan langkah demi langkah. DYOR.',
   },
 };

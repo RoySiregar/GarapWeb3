@@ -1,4 +1,4 @@
-# Fakultas Crypto — Direktori Airdrop & Garapan
+# GarapWeb3 — Direktori Airdrop & Garapan
 
 Direktori kurasi **airdrop / testnet / Web3 games** untuk crypto hunter Indonesia — lengkap dengan panduan langkah demi langkah, estimasi reward, status biaya, jaringan, dan berita.
 
@@ -28,7 +28,7 @@ Direktori kurasi **airdrop / testnet / Web3 games** untuk crypto hunter Indonesi
 ## Struktur
 
 ```
-fakultas-crypto/
+GarapWeb3/
 ├─ prisma/
 │  ├─ schema.prisma        # Project, Step, NewsArticle (+ enums)
 │  ├─ seed.mjs             # contoh data (ganti via CMS)
@@ -100,9 +100,12 @@ npm run dev:lan           # http://<IP-LAN>:3300
 | `npm run db:check` | cek koneksi + jumlah data |
 | `npm run db:migrate` | migration (produksi) |
 | `npm run db:seed` | seed contoh data |
+| `npm run db:rebrand` | ganti teks brand lama di DB → GarapWeb3 |
 | `npm run db:studio` | Prisma Studio |
 
 > Halaman yang memakai DB ditandai `dynamic = 'force-dynamic'`, jadi `next build` **tidak** butuh koneksi DB.
+
+> **Rebrand:** `npm run db:rebrand` mengganti teks “Fakultas Crypto” pada project/berita yang sudah ada. Jalankan di jaringan Neon. Nama database, domain, dan handle sosial tidak diubah otomatis.
 
 ## Admin CMS (Fase 2)
 
@@ -161,6 +164,6 @@ npm run dev:lan           # http://<IP-LAN>:3300
 
 ## Disclaimer
 
-Materi di Fakultas Crypto **edukatif**, **bukan nasihat keuangan**. Airdrop berisiko scam/kerugian.
+Materi di GarapWeb3 **edukatif**, **bukan nasihat keuangan**. Airdrop berisiko scam/kerugian.
 Selalu verifikasi link resmi, jangan bagikan seed phrase, dan gunakan wallet terpisah untuk garapan.
 Data `seed` bersifat **contoh** — ganti dengan kurasi Anda sendiri.

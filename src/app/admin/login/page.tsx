@@ -4,7 +4,7 @@ import { isAdmin } from '@/lib/auth';
 import { login } from '../actions';
 
 export const metadata = {
-  title: 'Admin Login — Fakultas Crypto',
+  title: 'Admin Login — GarapWeb3',
   robots: { index: false, follow: false },
 };
 
