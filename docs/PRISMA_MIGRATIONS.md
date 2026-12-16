@@ -1,30 +1,32 @@
 # Prisma Migrations — GarapWeb3
 
-Saat ini project memakai `prisma db push` (cepat, tanpa riwayat migrasi). Untuk production
-yang sudah berisi data, migrasi perlu di-baseline agar perubahan schema aman dan bisa di-review.
+Repo ini sudah berisi **baseline migration** di `prisma/migrations/20261216000000_init` (dibuat
+offline dari schema dan diuji apply ke database kosong). Untuk DB production yang sudah berisi
+data, baseline harus ditandai sebagai *applied* (bukan dijalankan ulang).
 
 > **Jangan** menjalankan `prisma migrate dev` terhadap database production — perintah itu bisa
 > meminta reset. Production memakai `prisma migrate deploy`.
 > **Backup dulu** sebelum migrasi: lihat `docs/BACKUP_RESTORE.md`.
 
-## 1. Buat baseline migration (sekali, offline)
+## 1. Baseline migration (sudah disediakan)
 
-Baseline dibuat dari schema saat ini tanpa menyentuh DB:
+Baseline sudah ada di repo. Jika perlu membuat ulang dari schema saat ini (tanpa menyentuh DB):
 
 ```powershell
-New-Item -ItemType Directory -Force prisma\migrations\20261207000000_init | Out-Null
+New-Item -ItemType Directory -Force prisma\migrations\20261216000000_init | Out-Null
 
 npx prisma migrate diff `
   --from-empty `
   --to-schema-datamodel prisma/schema.prisma `
   --script `
-  --output prisma\migrations\20261207000000_init\migration.sql
+  --output prisma\migrations\20261216000000_init\migration.sql
 
 Set-Content prisma\migrations\migration_lock.toml 'provider = "postgresql"' -Encoding ASCII
 ```
 
 - Periksa `migration.sql` (CREATE TABLE/enum/index).
-- Commit folder `prisma/migrations/` + `migration_lock.toml`.
+- Folder `prisma/migrations/` + `migration_lock.toml` sudah di-commit.
+- Untuk DB existing: **lanjut ke langkah 2** (`migrate resolve`), jangan `migrate deploy` dulu.
 
 ## 2. Baseline database yang SUDAH ada (Neon production)
 
@@ -33,7 +35,7 @@ tanpa menjalankan ulang CREATE TABLE:
 
 ```powershell
 cd C:\Roy\GarapWeb3
-npx prisma migrate resolve --applied 20261207000000_init
+npx prisma migrate resolve --applied 20261216000000_init
 ```
 
 Lalu cek status:
