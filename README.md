@@ -47,6 +47,13 @@ GarapWeb3/
 └─ README.md
 ```
 
+## Dokumentasi
+
+- [Production QA checklist](docs/PRODUCTION_QA.md)
+- [Backup & Restore](docs/BACKUP_RESTORE.md)
+- [Prisma Migrations](docs/PRISMA_MIGRATIONS.md)
+- CI: `.github/workflows/ci.yml`
+
 ## Setup (Neon)
 
 > **Catatan jaringan:** jaringan kantor **memblokir** Neon (`*.neon.tech:5432` → timeout).
@@ -101,6 +108,8 @@ npm run dev:lan           # http://<IP-LAN>:3300
 | `npm run db:migrate` | migration (produksi) |
 | `npm run db:seed` | seed contoh data |
 | `npm run db:rebrand` | ganti teks brand lama di DB → GarapWeb3 |
+| `npm run db:migrate:deploy` | apply migrasi (production/staging) |
+| `npm run db:migrate:status` | cek status migrasi |
 | `npm run db:studio` | Prisma Studio |
 
 > Halaman yang memakai DB ditandai `dynamic = 'force-dynamic'`, jadi `next build` **tidak** butuh koneksi DB.

@@ -15,3 +15,8 @@ out/
 *.log
 coverage/
 /prisma/*.db
+
+# local backups
+/backups/
+*.dump
+*.sql.gz
