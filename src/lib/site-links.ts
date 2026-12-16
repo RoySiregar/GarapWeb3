@@ -11,6 +11,7 @@ function safeEmail(value: string | undefined): string {
 export const SITE_LINKS = {
   telegramChannel: safeUrl(process.env.NEXT_PUBLIC_TELEGRAM_CHANNEL),
   telegramGroup: safeUrl(process.env.NEXT_PUBLIC_TELEGRAM_GROUP),
+  youtube: safeUrl(process.env.NEXT_PUBLIC_YOUTUBE),
   x: safeUrl(process.env.NEXT_PUBLIC_X),
   discord: safeUrl(process.env.NEXT_PUBLIC_DISCORD),
   contactEmail: safeEmail(process.env.NEXT_PUBLIC_CONTACT_EMAIL),

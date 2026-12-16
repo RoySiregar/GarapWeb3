@@ -14,6 +14,7 @@ export default function ContactPage() {
     { label: 'Email', href: SITE_LINKS.contactEmail ? `mailto:${SITE_LINKS.contactEmail}` : '' },
     { label: 'Channel Telegram', href: SITE_LINKS.telegramChannel },
     { label: 'Grup Telegram', href: SITE_LINKS.telegramGroup },
+    { label: 'YouTube', href: SITE_LINKS.youtube },
     { label: 'X (Twitter)', href: SITE_LINKS.x },
     { label: 'Discord', href: SITE_LINKS.discord },
   ].filter((channel) => Boolean(channel.href));

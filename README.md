@@ -146,7 +146,7 @@ npm run dev:lan           # http://<IP-LAN>:3300
 - Footer: **Tentang + peringatan keamanan**, **donasi** (EVM/SOL/BTC + tombol salin), **komunitas**, **legal**, **copyright**.
 - Halaman: `/keamanan`, `/terms`, `/privacy`, `/contact` (Get Listed / Contact Us).
 - Isi env komunitas/kontak (opsional; link disembunyikan bila kosong):
-  `NEXT_PUBLIC_TELEGRAM_CHANNEL`, `NEXT_PUBLIC_TELEGRAM_GROUP`, `NEXT_PUBLIC_X`, `NEXT_PUBLIC_DISCORD`, `NEXT_PUBLIC_CONTACT_EMAIL`.
+  `NEXT_PUBLIC_TELEGRAM_CHANNEL`, `NEXT_PUBLIC_TELEGRAM_GROUP`, `NEXT_PUBLIC_YOUTUBE`, `NEXT_PUBLIC_X`, `NEXT_PUBLIC_DISCORD`, `NEXT_PUBLIC_CONTACT_EMAIL`.
 - Catatan: halaman legal adalah **template** — perlu review penasihat hukum sebelum dipublikasikan.
 
 ## Deploy (Vercel + Neon)

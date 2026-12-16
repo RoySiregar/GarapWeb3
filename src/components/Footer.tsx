@@ -1,58 +1,9 @@
 import Link from 'next/link';
 import { CopyButton } from '@/components/CopyButton';
-import { DONATION_WALLETS, SITE_LINKS } from '@/lib/site-links';
-
-type Social = {
-  label: string;
-  href: string;
-  kind: 'telegram' | 'x' | 'discord';
-};
-
-function SocialIcon({ kind }: { kind: Social['kind'] }) {
-  const common = {
-    viewBox: '0 0 24 24',
-    fill: 'none',
-    stroke: 'currentColor',
-    strokeWidth: 1.8,
-    strokeLinecap: 'round' as const,
-    strokeLinejoin: 'round' as const,
-    className: 'h-3.5 w-3.5',
-    'aria-hidden': true,
-  };
-
-  if (kind === 'telegram') {
-    return (
-      <svg {...common}>
-        <path d="M22 3 2 11l6 2 2 6 4-4 5 3 3-15Z" />
-        <path d="M8 13l9-6-6 8" />
-      </svg>
-    );
-  }
-  if (kind === 'x') {
-    return (
-      <svg {...common}>
-        <path d="M4 4l16 16" />
-        <path d="M20 4 4 20" />
-      </svg>
-    );
-  }
-  return (
-    <svg {...common}>
-      <path d="M5 6h14v9H9l-4 3V6Z" />
-      <path d="M9 10h.01M15 10h.01" />
-    </svg>
-  );
-}
+import { ExpandableSocialIcons } from '@/components/ExpandableSocialIcons';
+import { DONATION_WALLETS } from '@/lib/site-links';
 
 export function Footer() {
-  const allSocials: Social[] = [
-    { label: 'Channel Telegram', href: SITE_LINKS.telegramChannel, kind: 'telegram' },
-    { label: 'Grup Telegram', href: SITE_LINKS.telegramGroup, kind: 'telegram' },
-    { label: 'X (Twitter)', href: SITE_LINKS.x, kind: 'x' },
-    { label: 'Discord', href: SITE_LINKS.discord, kind: 'discord' },
-  ];
-  const socials = allSocials.filter((social) => Boolean(social.href));
-
   const year = new Date().getFullYear();
 
   return (
@@ -117,25 +68,9 @@ export function Footer() {
         <div className="space-y-5">
           <div>
             <h3 className="text-xs font-mono uppercase tracking-wider text-zinc-400">Komunitas</h3>
-            {socials.length > 0 ? (
-              <ul className="mt-2 space-y-1.5">
-                {socials.map((social) => (
-                  <li key={social.label}>
-                    <a
-                      href={social.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-xs text-zinc-400 hover:text-violet-300 transition-colors"
-                    >
-                      <SocialIcon kind={social.kind} />
-                      {social.label} <span aria-hidden="true">↗</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="mt-2 text-xs text-zinc-500">Kanal komunitas segera diumumkan.</p>
-            )}
+            <div className="mt-2">
+              <ExpandableSocialIcons />
+            </div>
             <Link
               href="/contact"
               className="mt-2 inline-flex items-center gap-1 text-xs text-violet-300 hover:text-violet-200"
