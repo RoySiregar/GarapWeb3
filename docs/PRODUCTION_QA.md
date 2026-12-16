@@ -3,9 +3,14 @@
 Checklist ini dipakai sebelum situs dipromosikan / dianggap production-ready.
 Centang setiap item; jika ada yang gagal, catat di bagian Sign-off.
 
+> **Cara cepat:** jalankan `npm run qa` (backup Neon + cek DB + lint/build + smoke HTTP).
+> Ulangi tanpa build: `npm run qa:fast`. Untuk Postgres lokal: `npm run qa:local` / `npm run qa:local-fast`.
+> QA otomatis bersifat read-only; CRUD admin tetap diuji manual di bagian 2.
+
 ## 0. Rebrand & environment
 
 - [ ] `npm run db:rebrand` sudah dijalankan di Neon dari jaringan sendiri.
+- [ ] `npm run db:check-brand` → tidak ada brand lama di database.
 - [ ] Env Vercel/hosting terisi:
   - `DATABASE_URL` (pooled + `pgbouncer=true`)
   - `DIRECT_URL` (direct)

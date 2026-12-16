@@ -19,7 +19,12 @@
     "start:lan": "next start -H 19e36255972107d42b8cecb77ef5622e842e8a50778a6ed8dd1ce94732daca9e -p 3300",
     "db:rebrand": "node --env-file=.env prisma/rebrand.mjs",
     "db:migrate:deploy": "prisma migrate deploy",
-    "db:migrate:status": "prisma migrate status"
+    "db:migrate:status": "prisma migrate status",
+    "qa": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/quick-qa.ps1",
+    "qa:local": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/quick-qa.ps1 -Local",
+    "db:check-brand": "node --env-file=.env prisma/check-brand.mjs",
+    "qa:fast": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/quick-qa.ps1 -SkipBuild",
+    "qa:local-fast": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/quick-qa.ps1 -Local -SkipBuild"
   },
   "prisma": {
     "seed": "node prisma/seed.mjs"

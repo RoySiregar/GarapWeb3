@@ -20,6 +20,7 @@ function rebrand(value) {
 }
 
 let projectCount = 0;
+let stepCount = 0;
 let newsCount = 0;
 
 try {
@@ -36,6 +37,19 @@ try {
     }
   }
 
+  const steps = await prisma.step.findMany();
+  for (const step of steps) {
+    const data = {};
+    for (const key of ['title', 'description']) {
+      const next = rebrand(step[key]);
+      if (next !== step[key]) data[key] = next;
+    }
+    if (Object.keys(data).length > 0) {
+      await prisma.step.update({ where: { id: step.id }, data });
+      stepCount += 1;
+    }
+  }
+
   const news = await prisma.newsArticle.findMany();
   for (const article of news) {
     const data = {};
@@ -49,7 +63,7 @@ try {
     }
   }
 
-  console.log(`Rebrand DB done: ${projectCount} projects, ${newsCount} news`);
+  console.log(`Rebrand DB done: ${projectCount} projects, ${stepCount} steps, ${newsCount} news`);
 } catch (error) {
   console.error('Rebrand DB failed:', error);
   process.exitCode = 1;

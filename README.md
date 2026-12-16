@@ -108,8 +108,13 @@ npm run dev:lan           # http://<IP-LAN>:3300
 | `npm run db:migrate` | migration (produksi) |
 | `npm run db:seed` | seed contoh data |
 | `npm run db:rebrand` | ganti teks brand lama di DB → GarapWeb3 |
+| `npm run db:check-brand` | cek sisa brand lama di DB |
 | `npm run db:migrate:deploy` | apply migrasi (production/staging) |
 | `npm run db:migrate:status` | cek status migrasi |
+| `npm run qa` | backup Neon + cek DB + lint/build + smoke HTTP |
+| `npm run qa:fast` | QA cepat tanpa build (backup + smoke) |
+| `npm run qa:local` | QA cepat memakai Postgres lokal 5433 |
+| `npm run qa:local-fast` | QA lokal tanpa build |
 | `npm run db:studio` | Prisma Studio |
 
 > Halaman yang memakai DB ditandai `dynamic = 'force-dynamic'`, jadi `next build` **tidak** butuh koneksi DB.

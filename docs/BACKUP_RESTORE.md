@@ -5,6 +5,8 @@ migrasi, atau insiden.
 
 > Jangan pernah commit file backup. Folder `backups/` dan `*.dump` sudah masuk `.gitignore`.
 > Backup berisi data; simpan di lokasi terenkripsi dengan akses terbatas.
+>
+> **Cara cepat:** `npm run qa` otomatis membuat backup ke `backups/` sebelum smoke test.
 
 ## 1. Neon PITR / Branch (utama)
 
