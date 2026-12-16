@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
+import { FloatingSocialBar } from '@/components/FloatingSocialBar';
 import { siteBase } from '@/lib/seo';
 
 export const metadata: Metadata = {
@@ -34,10 +35,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="id" className="dark">
-      <body className="min-h-screen bg-[#0a0a12] text-zinc-100 font-sans antialiased">
+      <body className="min-h-screen bg-[#0a0a12] text-zinc-100 font-sans antialiased pb-24 xl:pb-0">
         <Nav />
         <main className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-6">{children}</main>
         <Footer />
+        <FloatingSocialBar />
       </body>
     </html>
   );
