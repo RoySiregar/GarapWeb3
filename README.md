@@ -144,6 +144,7 @@ npm run dev:lan           # http://<IP-LAN>:3300
 ## Footer, Legal & Donasi
 
 - Footer: **Tentang + peringatan keamanan**, **donasi** (EVM/SOL/BTC + tombol salin), **komunitas**, **legal**, **copyright**.
+- **Floating social bar** global: rail kanan di desktop, bar bawah di mobile; disembunyikan di `/admin*`.
 - Halaman: `/keamanan`, `/terms`, `/privacy`, `/contact` (Get Listed / Contact Us).
 - Isi env komunitas/kontak (opsional; link disembunyikan bila kosong):
   `NEXT_PUBLIC_TELEGRAM_CHANNEL`, `NEXT_PUBLIC_TELEGRAM_GROUP`, `NEXT_PUBLIC_YOUTUBE`, `NEXT_PUBLIC_X`, `NEXT_PUBLIC_DISCORD`, `NEXT_PUBLIC_CONTACT_EMAIL`.

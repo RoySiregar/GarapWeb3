@@ -3,6 +3,7 @@ import './globals.css';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
 import { FloatingSocialBar } from '@/components/FloatingSocialBar';
+import { FloatingSocialBarGate } from '@/components/FloatingSocialBarGate';
 import { siteBase } from '@/lib/seo';
 
 export const metadata: Metadata = {
@@ -39,7 +40,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Nav />
         <main className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-6">{children}</main>
         <Footer />
-        <FloatingSocialBar />
+        <FloatingSocialBarGate>
+          <FloatingSocialBar />
+        </FloatingSocialBarGate>
       </body>
     </html>
   );
