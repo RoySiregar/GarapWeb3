@@ -41,7 +41,7 @@ export function Footer() {
           </h3>
           <p className="text-xs text-zinc-400 leading-relaxed">
             Layanan di GarapWeb3 100% gratis. Jika informasi kami bermanfaat, Anda dapat
-            mendukung operasional situs ini melalui donasi sukarela ke alamat dompet berikut:
+            mendukung operasional situs ini melalui donasi sukarela ke alamat dompet berikut , Terimakasih:
           </p>
 
           <div className="space-y-2">
